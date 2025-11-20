@@ -1,0 +1,62 @@
+/* static/style.css */
+
+/* L-Design dyal L-Page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; /* Loune khfif */
+    color: #333;
+    margin: 20px;
+}
+
+/* T-Tazyin dyal L-Qayma (Index) */
+h1 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+ul {
+    list-style-type: none; /* N7iyyedou les points */
+    padding: 0;
+}
+li a {
+    display: block;
+    background-color: #fff;
+    margin-bottom: 8px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s;
+}
+li a:hover {
+    background-color: #e9ecef;
+}
+
+/* T-Tazyin dyal L-Flash Card */
+#flashcard-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+#answer-text {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    border-radius: 5px;
+}
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}

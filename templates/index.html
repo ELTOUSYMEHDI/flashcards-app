@@ -1,0 +1,31 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flashcards</title>
+</head>
+<body>
+    <h1>📚  Flashcards(Flashcards)</h1>
+    
+    <p><a href="{{ url_for('add_card') }}">**add une nouvelle cards**</a></p>
+    
+    <ul>
+        {% for card in cards %}
+            <li>
+                <a href="{{ url_for('card_view', id=card.id) }}">
+                    Card #{{ card.id }}: {{ card.question }}
+                </a>
+                
+                <a href="{{ url_for('edit_card', id=card.id) }}" style="margin-left: 15px; color: orange; text-decoration: none;">[Edit]</a>
+                
+                <form method="POST" action="{{ url_for('delete_card', id=card.id) }}" style="display: inline;">
+                    <button type="submit" style="background: none; border: none; color: red; cursor: pointer; padding: 0;">[Delete]</button>
+                </form>
+            </li>
+        {% else %}
+            <li>pas de carde add une cards!</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

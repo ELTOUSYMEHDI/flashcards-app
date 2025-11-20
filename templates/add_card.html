@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!DOCTYPE html>
+<html>
+<head><title>Ajouter Card</title></head>
+<body>
+    <h1>+ ajoute une nouvelle cards</h1>
+    <form method="POST">
+        <label for="question">face 1 (Question):</label><br>
+        <textarea id="question" name="question" required></textarea><br>
+        
+        <label for="answer">face 2 (Answer):</label><br>
+        <textarea id="answer" name="answer" required></textarea><br><br>
+        
+        <button type="submit">Save Card</button>
+    </form>
+    <p><a href="{{ url_for('index') }}">retoure</a></p>
+</body>
+</html>

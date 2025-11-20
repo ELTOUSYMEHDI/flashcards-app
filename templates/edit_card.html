@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>edit card #{{ card.id }}</title></head>
+<body>
+    <h1>✏️ edit Card #{{ card.id }}</h1>
+    <form method="POST">
+        <label for="question">face 1 (Question):</label><br>
+        <textarea id="question" name="question" required>{{ card.question }}</textarea><br>
+        
+        <label for="answer">face 2 (Answer):</label><br>
+        <textarea id="answer" name="answer" required>{{ card.answer }}</textarea><br><br>
+        
+        <button type="submit">S-Save T-edite</button>
+    </form>
+    <p><a href="{{ url_for('index') }}">retoure</a></p>
+</body>
+</html>
